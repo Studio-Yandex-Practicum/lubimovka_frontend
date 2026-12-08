@@ -8,7 +8,7 @@ $item-width: 240px;
   margin: 0;
   gap: 24px;
   grid-template-columns: repeat(auto-fill, $item-width);
-  place-content: center;
+  place-content: safe center;
 }
 
 .scrollable {
